@@ -1,0 +1,30 @@
+{
+  "joint_length_upper_fence_ft": {
+    "PIPE_0.25": 41.65,
+    "PIPE_0.28": 41.57,
+    "PIPE_0.315": 41.61,
+    "PIPE_0.375": 41.26,
+    "PIPE_0.5": 41.65
+  },
+  "mag_tee_threshold_kam": {
+    "0.25": 18.15,
+    "0.28": 16.86,
+    "0.315": 21.07,
+    "0.375": 23.86,
+    "0.5": 26.29
+  },
+  "classifier_conf_threshold": 0.7,
+  "calibrated_at": "2026-05-08T13:33:19",
+  "calibration_notes": {
+    "joint_length_PIPE_0.25": "Global PIPE fence (group n=2 < 10)",
+    "joint_length_PIPE_0.28": "Tukey far fence 3.0\u00d7IQR (n=110)",
+    "joint_length_PIPE_0.315": "Tukey far fence 3.0\u00d7IQR (n=182)",
+    "joint_length_PIPE_0.375": "Tukey far fence 3.0\u00d7IQR (n=68)",
+    "joint_length_PIPE_0.5": "Global PIPE fence (group n=2 < 10)",
+    "mag_threshold_0.25": "mu+2.5sigma fallback (n=2 < 10)",
+    "mag_threshold_0.28": "mu+2.5sigma fallback \u2014 GMM not well-separated (n=110)",
+    "mag_threshold_0.315": "GMM 2-component boundary (n=182)",
+    "mag_threshold_0.375": "mu+2.5sigma fallback \u2014 GMM not well-separated (n=68)",
+    "mag_threshold_0.5": "mu+2.5sigma fallback (n=2 < 10)"
+  }
+}
